@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link the CSS file -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Ballora's Gallery</title>
+    <link rel="icon" type="image/png" href="images/ballorahead.png" />
+  </head>
+  <body>
+    <!-- children of the body element -->
+    <div class="row1">
+      <div class="box center-content">
+        <div class="keypad">
+          <img src="images/keypad.png" id="key" onclick="showModal()" />
+        </div>
+      </div>
+    </div>
+    
+    <!-- Empty modal -->
+      <div class="row2">
+        <div class="box">
+          <div class="pic1">
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfoxy_headleft.png" id="fox1" onclick="changeTopLeft1()" draggable="false" />
+              </div>
+              <div class="box2">
+                <img src="images/newbabyhead_right.png" id="baby1" onclick="changeTopRight1()"  />
+              </div>
+            </div>
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfreddy_leftleg.png" id="freddy1" onclick= "changeBottomLeft1()"  />
+              </div>
+              <div class="box2">
+                <img src="images/newballora_rightleg.png" id="ballora1"  onclick= "changeBottomRight1()"/>
+              </div>
+            </div>
+            <div class="number ">
+              <img src="images/8.png" id="number8" class="hide"  />
+            </div>
+          </div>
+          <div class="pic2">
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfoxy_headleft.png" id="fox2" onclick= "changeTopLeft2()"  />
+              </div>
+              <div class="box2">
+                <img src="images/newbabyhead_right.png" id="baby2" onclick="changeTopRight2()" />
+              </div>
+            </div>
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfreddy_leftleg.png" id="freddy2" onclick= "changeBottomLeft2()" />
+              </div>
+              <div class="box2">
+                <img src="images/newballora_rightleg.png" id="ballora2" onclick= "changeBottomRight2()" />
+              </div>
+            </div>
+            <div class="number">
+              <img src="images/6.png" id="number6"  class="hide" />
+            </div>
+          </div>
+          <div class="pic3">
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfoxy_headleft.png" id="fox3" onclick="changeTopLeft3()" />
+              </div>
+              <div class="box2">
+                <img src="images/newbabyhead_right.png" id="baby3" onclick="changeTopRight3()" />
+              </div>
+            </div>
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfreddy_leftleg.png" id="freddy3" onclick= "changeBottomLeft3()" />
+              </div>
+              <div class="box2">
+                <img src="images/newballora_rightleg.png" id="ballora3" onclick= "changeBottomRight3()" />
+              </div>
+            </div>
+            <div class="number">
+              <img src="images/2.png" id="number2" class="hide" />
+            </div>
+          </div>
+          <div class="pic4">
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfoxy_headleft.png" id="fox4" onclick="changeTopLeft4()"/>
+              </div>
+              <div class="box2">
+                <img src="images/newbabyhead_right.png" id="baby4" onclick="changeTopRight4()"/>
+              </div>
+            </div>
+            <div class="babyrow1">
+              <div class="box2">
+                <img src="images/newfreddy_leftleg.png" id="freddy4" onclick="changeBottomLeft4()" />
+              </div>
+              <div class="box2">
+                <img src="images/newballora_rightleg.png" id="ballora4" onclick="changeBottomRight4()"/>
+              </div>
+            </div>
+            <div class="number">
+              <img src="images/3.png" id="number3" class="hide" />
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="row3  center-content">
+      <div class="box3 ">
+        <img src="images/arrow.png" id="arrow" class=" clickable3 hide" onclick="goToLink()"  />
+      </div>
+    </div>
+    <div class="modal center-content" id="myModal">
+      <span class="close" onclick="hideModal()">&times;</span>
+      <div class="modal-body center-content">
+        <div class="col2">
+            <div id="display"></div>
+
+            <div class="numbers">
+              <button onclick="addNumber(1)">1</button>
+              <button onclick="addNumber(2)">2</button>
+              <button onclick="addNumber(3)">3</button>
+              <button onclick="addNumber(4)">4</button>
+              <button onclick="addNumber(5)">5</button>
+              <button onclick="addNumber(6)">6</button>
+              <button onclick="addNumber(7)">7</button>
+              <button onclick="addNumber(8)">8</button>
+              <button onclick="addNumber(9)">9</button>
+            </div>
+            <button onclick="checkCode()">ENTER</button>
+<button onclick="clearCode()">CLEAR</button>
+          </div>
+          <div class="welcome-modal center-content" id="welcomeModal">
+            <span class="close" onclick="hideModal()">&times;</span>
+            <div class="welcome-box">
+              <h1>Welcome Visitor!</h1>
+              <p>See if you can escape!!</p>
+              <p>Have fun :]</p>
+            </div>
+          </div>
+          <div class="col neon-green">
+            <p class="hide" id="text1">
+              I dance on my toes,
+              I spin and twirl wherever music flows.
+              I practice my steps with grace and care,
+              Performing on stage for all to stare.
+              <br><br>
+              <b>What am I?</b>
+              <br><br>
+          
+              I cannot walk, but I love to crawl,
+              I drink from a bottle, though I'm very small.
+              My hair is red and use a pacifier when I go to bed.
+              I giggle and cry throughout the day,
+              And need lots of care along the way.
+              <br><br>
+              <b>What am I?</b>
+              <br><br>
+          
+              I have a pink bushy tail and white fur,
+              I sneak through the woods without a stir.
+              I'm clever and quick, with pointed ears,
+              I hunt for food and disappear.
+              <br><br>
+              <b>What am I?</b>
+              <br><br>
+          
+              I roam through forests, both fierce and strong,
+              In winter, I sleep for months long.
+              I love sweet honey and fish in a stream,
+              With thick fur and claws, I might seem mean.
+              <br><br>
+              <b>What am I?</b>
+            </p>
+          </div>
+    </div>
+    </div>
+    <audio src="sounds/right_answer.mp3" type="audio/mp3" id="right"></audio>
+    <audio src="sounds/wrong_answer.mp3" type="audio/mp3" id="wrong"></audio>
+    <audio src="sounds/KeypadBeep.wav" type="audio/wav" id="beep"></audio>
+    <audio src="sounds/fnafcheer.wav" type="audio/wav" id="cheer"></audio>
+    <audio id="backgroundmusic" autoplay loop>
+      <source src="sounds/background.wav" type="audio/wav">
+  </audio>
+    <script src="script.js"></script>
+    <script src="preload.js"></script>
+  </body>
+</html>
