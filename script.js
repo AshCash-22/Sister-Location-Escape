@@ -334,3 +334,9 @@ backgroundMusic.loop = true;
 backgroundMusic.volume = 0.5;
 
 backgroundMusic.play();
+
+
+backgroundMusic.loop = true;
+backgroundMusic.volume = 0.5;
+
+backgroundMusic.play();
