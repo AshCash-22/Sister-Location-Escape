@@ -232,7 +232,36 @@ img {
 .neon-green {
   background-color: #58ff58;
 }
+.modal {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 20;
+}
+.close {
+  color: #2b9e61;
+  position: fixed;
+  top: 10%;
+  right: 90%;
+  font-size: 50px;
+  font-weight: bold;
+}
 
+.close:hover,
+.close:focus {
+  color: #bbfbd9;
+  cursor: pointer;
+}
+.box {
+  width: 40%;
+  height: 80%;
+}
 /* styles if the screen is 600px or less */
 @media only screen and (max-width: 600px) {
 }
