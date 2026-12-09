@@ -14,9 +14,6 @@ var g13 = document.getElementById("fox4");
 var g14 = document.getElementById("baby4");
 var g15 = document.getElementById("freddy4");
 var g16 = document.getElementById("ballora4");
-function hideModal2() {
-  document.getElementById("myModal2").style.display = "none";
-}
 function showModal() {
   document.getElementById("myModal").style.display = "flex";
   document.getElementById("text1").classList.remove("hide");
