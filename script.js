@@ -23,9 +23,8 @@ function hideModal() {
   document.getElementById("myModal").style.display = "none";
 }
 
-function closeWelcome() {
-  document.getElementById("welcomeModal").style.display = "none";
-}
+/*function closeWelcome() {
+document.getElementById("welcomeModal").style.display = "none";}*/
 function changeTopRight1() {
   if (g2.src.match("images/newbabyhead_right.png")) {
     g2.src = "images/newfoxy_headright.png";
@@ -330,6 +329,12 @@ function goToLink() {
 }
 
 var backgroundMusic = new Audio("sounds/background.wav");
+
+backgroundMusic.loop = true;
+backgroundMusic.volume = 0.5;
+
+backgroundMusic.play();
+
 
 backgroundMusic.loop = true;
 backgroundMusic.volume = 0.5;
