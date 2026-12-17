@@ -184,7 +184,7 @@ function clearCode() {
 }
 
 function goToLink() {
-  window.location.href = "https://itzvivian09.github.io/FNAF-Escape-/";
+  window.location.href = "https://crkmlp.csb.app";
 }
 window.onload = function() {
   showWelcome();
